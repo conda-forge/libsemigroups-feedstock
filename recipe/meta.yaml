@@ -1,6 +1,6 @@
 {% set name = "libsemigroups" %}
-{% set version = "3.6.4" %}
-{% set sha256 = "177752ae410893d25fdc4270cdce408a2f9dea976aa711f176928a4ad21db5db" %}
+{% set version = "3.7.0" %}
+{% set sha256 = "fcc6594858ea677cbb365d2847980ba43913727e66b7632e25742eb1efed48e3" %}
 {% set repo = "https://github.com/libsemigroups/libsemigroups" %}
 {% set home = "https://libsemigroups.github.io/libsemigroups/" %}
 
